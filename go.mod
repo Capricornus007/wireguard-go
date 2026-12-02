@@ -9,3 +9,5 @@ require (
 	golang.org/x/sys v0.50.1-0.20261120131340-d4690d67735d
 	golang.zx2c4.com/wintun v0.0.0-20230126152724-0fa3db229ce2
 )
+
+require github.com/stretchr/testify v1.12.1 // indirect
